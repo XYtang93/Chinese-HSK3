@@ -1,0 +1,6 @@
+{
+  "name": "HSK 3 标准教程交互学习平台",
+  "description": "面向《HSK标准教程》第三册全20课的交互式中文学习应用，涵盖全书生词、四篇对应课文朗读、语言点拆解与综合操练。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
